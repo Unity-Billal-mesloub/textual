@@ -18,7 +18,7 @@ Build cross-platform user interfaces with a simple Python API. Run your apps in 
 Textual's API combines modern Python with the best of developments from the web world, for a lean app development experience.
 De-coupled components and an advanced [testing](https://textual.textualize.io/guide/testing/) framework ensure you can maintain your app for the long-term.
 
-Want some more examples? See the [examples](https://github.com/Textualize/textual/tree/main/examples) directory.
+Want some more examples? See the [examples](https://github.com/Unity-Billal-mesloub/textual/tree/main/examples) directory.
 
 ```python
 """
@@ -148,7 +148,7 @@ Run the following command to see a little of what Textual can do:
 python -m textual
 ```
 
-Or try the [textual demo](https://github.com/textualize/textual-demo) *without* installing (requires [uv](https://docs.astral.sh/uv/)):
+Or try the [textual demo](https://github.com/Unity-Billal-mesloub/textual-demo) *without* installing (requires [uv](https://docs.astral.sh/uv/)):
 
 ```bash
 uvx --python 3.12 textual-demo
@@ -195,7 +195,7 @@ Here's how to serve the demo app:
 textual serve "python -m textual"
 ```
 
-In addition to serving your apps locally, you can serve apps with [Textual Web](https://github.com/Textualize/textual-web).
+In addition to serving your apps locally, you can serve apps with [Textual Web](https://github.com/Unity-Billal-mesloub/textual-web).
 
 Textual Web's firewall-busting technology can serve an unlimited number of applications.
 
